@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reneilwe Gwangwa's personal portfolio showcasing web development skills, projects and professional experience.">
+    <link rel="stylesheet" href="style.css">
+    <title>Reneilwe Gwangwa | Personal Portfolio</title>
+</head>
+<body>
+    <header>
+        <nav aria-label="Main navigation">
+            <a href="#" class="logo">RG.</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+                ☰
+            </button>
+            <button class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode">
+                <span aria-hidden="true">☾</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="hero-greeting">Hello, I'm</p>
+
+                <h1>Reneilwe Gwangwa</h1>
+
+                <h2>Frontend Web Developer</h2>
+
+                <p class="hero-description">
+                    I am a Web Developer passionate about building responsive,
+                    user-friendly and visually appealing web applications.
+                    I am also growing my skills towards becoming a Full Stack Developer.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/images/Neo.jpg" alt="Reneilwe Gwangwa">
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="about-content">
+                <h2>About Me</h2>
+                <p>
+                    I am a Web Developer with a Diploma in Information Technology
+                    from Belgium Campus iTversity. I have practical experience
+                    in frontend development, where I worked on building responsive
+                    user interfaces and turning designs into functional web pages.
+                </p>
+
+                <p>
+                    I enjoy learning new technologies, solving problems and
+                    creating user-friendly digital experiences. I am continuously
+                    developing my skills as I work towards becoming a Full Stack
+                    Developer.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <div class="skills-content">
+                <h2>My Skills</h2>
+                <p class="skills-description">
+                    Technologies and tools I use to build modern web applications.
+                </p>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>HTML5</h3>
+                        <p>Building structured web pages using semantic HTML.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>CSS3</h3>
+                        <p>Creating responsive layouts and styling web interfaces.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>JavaScript</h3>
+                        <p>Adding interactivity and functionality to web applications.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>React</h3>
+                        <p>Building reusable components and interactive user interfaces.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>TypeScript</h3>
+                        <p>Writing structured JavaScript with static type checking.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Git & GitHub</h3>
+                        <p>Managing code and collaborating on development projects.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="projects-content">
+                <h2>Featured Projects</h2>
+                <p class="projects-description">
+                    Here are some of the projects I have worked on.
+                </p>
+
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h3>Responsive Landing Page</h3>
+                        <p>Responsive layout, navigation and mobile-friendly design.</p>
+                        <p>Technologies: HTML, CSS, JavaScript</p>
+                        <a href="https://github.com/Reneilwe001/Web_Development_Internship/tree/main/Task%201%20-%20Responsive%20Landing%20Page" target="_blank" rel="noopener noreferrer">
+                            View on GitHub
+                        </a>
+                        <button class="project-details-btn" data-modal="landing-modal">
+                            View Details
+                        </button>
+                    </div>
+                    <div id="landing-modal" class="project-modal" role="dialog" aria-modal="true" aria-labelledby="landing-title">
+                        <div class="modal-content">
+                            <button class="modal-close" aria-label="Close modal">&times;</button>
+                            <h2 id="landing-title">Responsive Landing Page</h2>
+                            <p>
+                                A responsive landing page built using HTML, CSS and JavaScript.
+                                It focuses on a clean layout, navigation and mobile-friendly design.
+                            </p>
+                            <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>A personal website showcasing my profile, skills and development projects.</p>
+                        <p>Technologies: HTML, CSS, JavaScript</p>
+                        <a href="https://github.com/Reneilwe001/Web_Development_Internship/tree/main/Task%202%20-%20Personal%20Portfolio" target="_blank" rel="noopener noreferrer">
+                            View on GitHub
+                        </a>
+                        <button class="project-details-btn" data-modal="portfolio-modal">
+                            View Details
+                        </button>
+                    </div>
+                    <div id="portfolio-modal" class="project-modal"
+                        role="dialog"
+                        aria-modal="true"
+                        aria-labelledby="portfolio-title">
+
+                        <div class="modal-content">
+                            <button class="modal-close" aria-label="Close modal">&times;</button>
+                            <h2 id="portfolio-title">Personal Portfolio Website</h2>
+                            <p>
+                                A personal website showcasing my profile, technical skills,
+                                professional experience and development projects.
+                            </p>
+                            <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <h3>Online Quiz Application</h3>
+                        <p>Interactive quizzes, question handling and score display.</p>
+                        <p>Technologies: HTML, CSS, JavaScript</p>
+                        <a href="https://github.com/Reneilwe001/Web_Development_Internship/tree/main/Task%204%20-%20Online%20Quiz%20Application" target="_blank" rel="noopener noreferrer">
+                            View on GitHub
+                        </a>
+                        <button class="project-details-btn" data-modal="quiz-modal">
+                            View Details
+                        </button>
+                    </div>
+                    <div id="quiz-modal" class="project-modal"
+                        role="dialog"
+                        aria-modal="true"
+                        aria-labelledby="quiz-title">
+
+                        <div class="modal-content">
+                            <button class="modal-close" aria-label="Close modal">&times;</button>
+                            <h2 id="quiz-title">Online Quiz Application</h2>
+                            <p>
+                                An interactive quiz application that allows users to answer
+                                questions, navigate through quizzes and view their scores.
+                            </p>
+                            <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <h3>E-Commerce Website</h3>
+                        <p>Product displays, categories, navigation and responsive shopping interface.</p>
+                        <p>Technologies: HTML, CSS, JavaScript</p>
+                        <a href="https://github.com/Reneilwe001/Web_Development_Internship/tree/main/Task%205%20-%20E-Commerce%20Website" target="_blank" rel="noopener noreferrer">
+                            View on GitHub
+                        </a>
+                        <button class="project-details-btn" data-modal="ecommerce-modal">
+                            View Details
+                        </button>
+                    </div>
+                    <div id="ecommerce-modal" class="project-modal"
+                        role="dialog"
+                        aria-modal="true"
+                        aria-labelledby="ecommerce-title">
+
+                        <div class="modal-content">
+                            <button class="modal-close" aria-label="Close modal">&times;</button>
+
+                            <h2 id="ecommerce-title">E-Commerce Website</h2>
+
+                            <p>
+                                A responsive e-commerce website featuring product displays,
+                                product categories, navigation and a shopping interface.
+                            </p>
+
+                            <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="contact-content">
+                <h2>Get In Touch</h2>
+                <p>
+                    I am open to new opportunities, collaborations
+                    and connecting with other developers.
+                </p>
+                <p>
+                    Email:
+                    <a href="mailto:reneilweneo489@gmail.com">
+                        reneilweneo489@gmail.com
+                    </a>
+                </p>
+                <p>
+                    GitHub:
+                    <a href="https://github.com/Reneilwe001" target="_blank" rel="noopener noreferrer">
+                        Visit my GitHub
+                    </a>
+                </p>
+                <p>
+                    LinkedIn:
+                    <a href="https://www.linkedin.com/in/reneilwe-gwangwa-4b084a222" target="_blank" rel="noopener noreferrer">
+                        Connect with me on LinkedIn
+                    </a>
+                </p>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2026 Reneilwe Gwangwa. All rights reserved.</p>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
