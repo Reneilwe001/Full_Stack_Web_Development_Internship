@@ -14,6 +14,8 @@ A responsive personal portfolio website showcasing my profile, technical skills,
 - CSS3
 - JavaScript (ES6+)
 - Git & GitHub
+- GitHub Pages
+- GitHub Actions
 
 ### Features
 
@@ -23,6 +25,7 @@ A responsive personal portfolio website showcasing my profile, technical skills,
 - Smooth scrolling navigation
 - Interactive project detail modals
 - Contact links for email, GitHub and LinkedIn
+- Automated deployment using GitHub Actions and GitHub Pages
 
 ---
 
@@ -37,6 +40,9 @@ A responsive task management application that allows users to organise daily act
 - HTML5
 - CSS3
 - JavaScript (ES6+)
+- DOM Manipulation
+- localStorage API
+- CSS Transitions
 - Git & GitHub
 
 ### Features
@@ -49,6 +55,7 @@ A responsive task management application that allows users to organise daily act
 - Dynamic task counter based on the selected filter
 - Save tasks using browser localStorage
 - Form validation
+- Category and status badges
 - Responsive, mobile-friendly design
 
 ---
@@ -58,3 +65,5 @@ A responsive task management application that allows users to organise daily act
 - Visual Studio Code
 - Git
 - GitHub
+- GitHub Actions
+- GitHub Pages
